@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Defensor Estelar</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="contenedor">
+    <canvas id="canvas" width="800" height="600"></canvas>
+
+    <!-- MENÚ DE INICIO -->
+    <div id="menu">
+      <h1>DEFENSOR ESTELAR</h1>
+      <div class="nave-triangulo">△</div>
+
+      <div class="caja-controles">
+        <div class="titulo-controles">CONTROLES</div>
+        <div class="lista">
+          <div>↑ &nbsp; ACELERAR</div>
+          <div>← &nbsp; GIRAR IZQUIERDA</div>
+          <div>→ &nbsp; GIRAR DERECHA</div>
+          <!-- FRENO ELIMINADO -->
+          <div><span class="tecla-space">SPACEBAR</span> &nbsp;DISPARAR</div>
+          <div>P &nbsp; PAUSA</div>
+        </div>
+        <button id="btnIniciar">INICIAR JUEGO</button>
+      </div>
+
+      <div class="footer">© 1980 &nbsp;•&nbsp; <span class="parpadeo">PRESIONAR ENTER</span> &nbsp;•&nbsp; V1.0</div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

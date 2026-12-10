@@ -1,0 +1,126 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: monospace;
+  overflow: hidden;
+}
+#contenedor {
+  position: relative;
+  width: 800px;
+  height: 600px;
+  background: #000 url('https://www.transparenttextures.com/patterns/stardust.png');
+  background-color: #02020a;
+}
+canvas {
+  display: block;
+  border: none;
+  cursor:none;
+}
+
+/* --- MENÚ IGUAL A TU IMAGEN --- */
+#menu {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle, rgba(2,2,20,0.6) 0%, rgba(0,0,0,0.9) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#menu h1 {
+  font-size: 78px;
+  letter-spacing: 4px;
+  color: #fff;
+  -webkit-text-stroke: 2px #00e5ff;
+  text-shadow: 0 0 5px #00e5ff, 0 0 15px #00e5ff, 0 0 30px #00e5ff;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.nave-triangulo {
+  font-size: 42px;
+  color: white;
+  text-shadow: 0 0 10px white;
+  margin-bottom: 18px;
+}
+.caja-controles {
+  width: 560px;
+  border: 2px solid #00e5ff;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0,229,255,0.6), inset 0 0 20px rgba(0,229,255,0.15);
+  background: rgba(0, 20, 30, 0.75);
+  padding: 14px 28px 22px 28px;
+  position: relative;
+}
+.caja-controles::before, .caja-controles::after {
+  content: "•";
+  position: absolute;
+  color: #00e5ff;
+  font-size: 24px;
+}
+.caja-controles::before { top: 8px; left: 90px; }
+.caja-controles::after { bottom: 8px; right: 90px; }
+.titulo-controles {
+  color: #7ff3ff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+.titulo-controles::before { content: "•  "; }
+.titulo-controles::after { content: "  •"; }
+.lista {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 22px;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.lista span {
+  display: inline-block;
+  min-width: 140px;
+}
+.tecla-space {
+  border: 1.5px solid white;
+  border-radius: 5px;
+  padding: 1px 8px;
+  font-size: 16px;
+  vertical-align: middle;
+}
+#btnIniciar {
+  margin-top: 18px;
+  background: #00e676;
+  color: #000;
+  font-family: monospace;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 10px 36px;
+  border: 3px solid #b9ffcf;
+  border-radius: 10px;
+  box-shadow: 0 0 18px #00e676;
+  cursor: pointer;
+}
+#btnIniciar:hover { background: #00ff88; }
+.footer {
+  margin-top: 14px;
+  color: #6aa5b5;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+.footer b { color: #fff; }
+.parpadeo {
+  color: #ffe600;
+  animation: parpadeo 1s infinite;
+}
+@keyframes parpadeo {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0; }
+}
